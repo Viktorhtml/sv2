@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="ai.html" />
+    <title>Simple Server Workaround</title>
+  </head>
+  <body>
+    <h1>Use this instead:</h1>
+    <p>Open PowerShell and run:</p>
+    <pre>python -c "import http.server; http.server.HTTPServer(('', 8000), http.server.SimpleHTTPRequestHandler).serve_forever()"</pre>
+    <p>OR install Python from microsoft.com/python</p>
+    <p>Then visit: http://localhost:8000/ai.html</p>
+  </body>
+</html>

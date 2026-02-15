@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My AI</title>
+    <link rel="stylesheet" href="ai.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="sidebar">
+        <h2>My AI</h2>
+        <button class="new-chat">+ New Chat</button>
+      </div>
+
+      <div class="chat-area">
+        <div id="chat"></div>
+
+        <div class="input-area">
+          <input id="message" placeholder="Message AI..." autocomplete="off" />
+          <button id="send" onclick="sendMessage()">Send</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="ai.js"></script>
+  </body>
+</html>
